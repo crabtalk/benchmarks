@@ -1,0 +1,7 @@
+.git
+target
+**/target
+berm/v8-aeo-replay/results
+berm/v8-aeo-replay/handlers/workerd/workerd-*.capnp
+berm/v8-aeo-replay/handlers/workerd/workerd-*.router.mjs
+node_modules

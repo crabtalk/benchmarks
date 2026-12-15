@@ -1,0 +1,8 @@
+.git
+target
+**/target
+berm/v8-cold-start/results
+berm/v8-cold-start/services
+berm/v8-cold-start/handlers/workerd/workerd-*.capnp
+berm/v8-cold-start/handlers/workerd/workerd-*.router.mjs
+node_modules

@@ -1,0 +1,7 @@
+.git
+target
+**/target
+berm/v8-noisy-neighbor/results
+berm/v8-noisy-neighbor/handlers/workerd/workerd-*.capnp
+berm/v8-noisy-neighbor/handlers/workerd/workerd-*.router.mjs
+node_modules
